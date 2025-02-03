@@ -1,1 +1,65 @@
-Init
+# **Rapport du Matin – Jour 1 (03/02/2025)**
+
+---
+
+## **1. Mise en place de la charte (8h30 - 10h00)**
+
+### **Objectif :**
+La première partie de la matinée a été consacrée à l'élaboration de la **charte de groupe** pour structurer notre collaboration et définir les règles de fonctionnement tout au long de la semaine.
+
+### **Détails des actions réalisées :**
+
+- **Élaboration de la charte collective :**
+  - Définition des **règles internes** :
+    - Engagement à la **présence quotidienne** et à la **ponctualité**.
+    - Règles de **communication respectueuse** et gestion proactive des conflits.
+    - Obligation de tenir à jour les **time sheets** et de documenter chaque tâche réalisée.
+  - **Organisation des canaux de communication** :
+    - **Discord** pour la communication interne rapide (messages texte, appels vocaux) et le **partage des fichiers**.
+    - **Teams** pour les échanges avec les professeurs et les réunions officielles.
+  - **Gestion documentaire et partage de fichiers** :
+    - Utilisation de **GitHub** pour le versionnage des configurations, scripts, et documentation technique.
+    - Tous les **fichiers non techniques** (captures d’écran, documents de travail) sont partagés et organisés dans des **canaux dédiés sur Discord**.
+  - **Livrables et deadlines** :
+    - Résumés journaliers et time sheets remis chaque jour avant **18h00**.
+    - La charte a été finalisée et remise aux professeurs à **9h50**, débloquant l'accès au matériel.
+
+---
+
+## **2. Mise en place des outils de gestion de projet (10h00 - 10h15)**
+
+### **Objectif :**
+Faciliter la gestion des tâches et le suivi de l’avancement du projet grâce à des outils collaboratifs.
+
+### **Outils choisis :**
+
+- **Kanban (hébergé sur GitHub Projects)** :
+  - Organisation des tâches selon les colonnes :
+    - **À faire (To Do)** : Tâches planifiées mais non entamées.
+    - **En cours (In Progress)** : Tâches en cours de réalisation.
+    - **Fait (Done)** : Tâches finalisées.
+  - Suivi des priorités avec des étiquettes (Sécurité, Infrastructure, Web, etc.).
+
+- **GitHub** :
+  - Dépôt centralisé pour le code, les configurations et la documentation technique.
+  - Utilisation du **Wiki GitHub** pour la documentation détaillée de chaque étape du projet.
+
+- **Discord** :
+  - Communication interne rapide via des **canaux thématiques** (Sécurité, Web, Infrastructure).
+  - Partage de **fichiers non techniques** (images, schémas, documents de travail).
+  - Coordination vocale pour les réunions informelles et les discussions techniques.
+
+- **Teams** :
+  - Plateforme officielle pour les communications avec les professeurs.
+  - Organisation des réunions de suivi et présentation de l’infrastructure.
+
+---
+
+## **3. Réflexion sur l'infrastructure (10h15 - 12h00)**
+
+### **Objectif :**
+Planifier l’infrastructure réseau à déployer en tenant compte des exigences de sécurité, de performance et de la collaboration intergroupes.
+
+### **Détails des actions réalisées :**
+
+1. **Première ébauche de la topologie réseau :**
