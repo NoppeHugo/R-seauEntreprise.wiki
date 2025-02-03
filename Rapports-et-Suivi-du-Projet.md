@@ -53,6 +53,15 @@ Faciliter la gestion des tâches et le suivi de l’avancement du projet grâce 
   - Plateforme officielle pour les communications avec les professeurs.
   - Organisation des réunions de suivi et présentation de l’infrastructure.
 
+## **Suivi du Temps avec Clockify**
+
+Afin de garder une trace des différentes tâches réalisées tout au long du projet, nous avons choisi d'utiliser **Clockify**. Cet outil nous permet de suivre le temps consacré à chaque activité de manière simple et collaborative.
+
+### **Objectif de l'utilisation de Clockify :**
+
+- **Suivi indicatif** : Le temps passé sur les tâches sera suivi à titre informatif uniquement.
+- **Transparence** : Faciliter la visualisation de l'avancement des différentes parties du projet.
+- **Organisation** : Aider à identifier les tâches qui nécessitent plus de temps que prévu afin de mieux ajuster notre planning si nécessaire.
 ---
 
 ## **3. Réflexion sur l'infrastructure (10h15 - 12h00)**
