@@ -63,3 +63,38 @@ Planifier l’infrastructure réseau à déployer en tenant compte des exigences
 ### **Détails des actions réalisées :**
 
 1. **Première ébauche de la topologie réseau :**
+
+
+
+# **Tableau de Présence – Semaine du 03/02 au 07/02/2025**
+
+| **Nom de l'Étudiant**  | **Lundi AM** | **Lundi PM** | **Mardi AM** | **Mardi PM** | **Mercredi AM** | **Mercredi PM** | **Jeudi AM** | **Jeudi PM** | **Vendredi AM** | **Vendredi PM** | **Points Présence** |
+|------------------------|--------------|--------------|--------------|--------------|-----------------|-----------------|--------------|--------------|-----------------|-----------------|---------------------|
+| HUYBRECHTS Louis       |      ✅     |              |              |              |                 |                 |              |              |                 |                 |                     |
+| VERVAEREN Lucien       |      ✅     |              |              |              |                 |                 |              |              |                 |                 |                     |
+| BIERMEZ Nicolas        |      ✅     |              |              |              |                 |                 |              |              |                 |                 |                     |
+| ZHENG Weili            |      ✅     |              |              |              |                 |                 |              |              |                 |                 |                     |
+| NEUT Hugo              |      ✅     |              |              |              |                 |                 |              |              |                 |                 |                     |
+| POLLART Julien         |      ✅     |              |              |              |                 |                 |              |              |                 |                 |                     |
+| YANDO Noël             |      ✅     |              |              |              |                 |                 |              |              |                 |                 |                     |
+| NOPPE Hugo             |      ✅     |              |              |              |                 |                 |              |              |                 |                 |                     |
+| DERRUINE Gaspard       |      ✅     |              |              |              |                 |                 |              |              |                 |                 |                     |
+| DELIME Thibault        |      ✅     |              |              |              |                 |                 |              |              |                 |                 |                     |
+| JACOBS Alexis          |      ✅     |              |              |              |                 |                 |              |              |                 |                 |                     |
+| ABRAHAM Louis          |      ✅     |              |              |              |                 |                 |              |              |                 |                 |                     |
+| LAROY Alex             |      ✅     |              |              |              |                 |                 |              |              |                 |                 |                     |
+| ADAM Edouard           |      ✅     |              |              |              |                 |                 |              |              |                 |                 |                     |
+| DEVROIE Lilian           |      ⚠️     |              |              |              |                 |                 |              |              |                 |                 |                     |
+| WASIQ Yassa           |    ❌       |              |              |              |                 |                 |              |              |                 |                 |                     |
+| LANNOYE Aurélien           |      ❌     |              |              |              |                 |                 |              |              |                 |                 |                     |
+| MONÉ CANADELL Fabian           |      ❌     |              |              |              |                 |                 |              |              |                 |                 |                     |
+
+---
+
+### **Légende :**
+
+- ✅ : Présent
+- ❌ : Absent (non justifié)
+- ⚠️ : Absent (justifié)
+
+---
